@@ -1,6 +1,7 @@
 __pycache__/
 *.pyc
 .venv/
+.vscode/
 venv/
 .DS_Store
 data/leaderboard.json
